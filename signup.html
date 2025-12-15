@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up Form</title>
+    <link rel="stylesheet" href="signup.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="icon" href="./favicon.ico.png">
+</head>
+<body>
+    <div class="bgImg">
+        <form class="signupForm" autocomplete="off">
+            <h2 class="title">Sign Up</h2>
+            <div class="underline"></div>
+            <div class="input_elements">
+                <div class="input_field">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" placeholder="Name" name="name" id="username" class="name_field">
+                </div>
+                
+                <div class="input_field">
+                    <i class="fa-solid fa-at"></i>
+                    <input type="email" placeholder="Email" name="email" id="useremail">
+                </div>
+                
+                <div class="input_field">
+                    <i class="fa-solid fa-key"></i>
+                    <input type="password" placeholder="Password" name="password" id="userpassword">
+                </div>
+                
+                <p><span class="text">Password Suggestions</span><a href="#" > Click Here!</a></p>
+            </div>
+                <button class="btns signup_btn">Sign Up</button>
+                <button class="btns signin_btn">Sign In</button>
+        </form>
+    </div>
+    <script src="signup.js"></script>
+</body>
+</html>
